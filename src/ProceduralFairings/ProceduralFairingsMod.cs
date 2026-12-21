@@ -1,3 +1,6 @@
+// Copyright 2026 Arden Arrison
+// SPDX-License-Identifier: Apache-2.0
+
 using System;
 using KSA;
 using StarMap.API;

@@ -1,4 +1,5 @@
 # Procedural Fairings for Kitten Space Agency (StarMap mod)
+# Copyright 2026 Arden Arrison. SPDX-License-Identifier: Apache-2.0
 # StarMap: the mod id must match the folder name, the assembly name (ProceduralFairings.dll)
 # and the id in "My Games/Kitten Space Agency/manifest.toml".
 id = "ProceduralFairings"

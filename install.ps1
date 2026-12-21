@@ -1,3 +1,6 @@
+# Copyright 2026 Arden Arrison
+# SPDX-License-Identifier: Apache-2.0
+
 # Builds Procedural Fairings and installs it into the KSA mods folder, then enables it in manifest.toml.
 #   powershell -ExecutionPolicy Bypass -File install.ps1            # build + install
 #   powershell -ExecutionPolicy Bypass -File install.ps1 -NoBuild   # install the already-built files
@@ -39,6 +42,7 @@ Copy-Item (Join-Path $src 'mod.toml') $dest -Force
 Copy-Item (Join-Path $src '*.xml') $dest -Force
 Copy-Item (Join-Path $src "$modId.dll") $dest -Force
 Copy-Item (Join-Path $src 'Meshes\*.glb') (Join-Path $dest 'Meshes') -Force
+Copy-Item (Join-Path $root 'LICENSE'), (Join-Path $root 'NOTICE') $dest -Force
 
 if (Test-Path $manifest) {
     $text = Get-Content $manifest -Raw

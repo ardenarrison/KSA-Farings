@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Copyright 2026 Arden Arrison. SPDX-License-Identifier: Apache-2.0
+
   Procedural fairing bases. The base ring reuses the stock CoreFairingA petal base meshes.
   The fairing shell itself is not part of this file: the ProceduralFairings plugin draws it
   from the ring wedges in ProceduralFairingsRings.xml, using the profile you edit in the

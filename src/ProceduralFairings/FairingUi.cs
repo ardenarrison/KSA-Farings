@@ -1,4 +1,7 @@
-﻿using System;
+﻿// Copyright 2026 Arden Arrison
+// SPDX-License-Identifier: Apache-2.0
+
+using System;
 using System.Collections.Generic;
 using Brutal.ImGuiApi;
 using Brutal.Numerics;

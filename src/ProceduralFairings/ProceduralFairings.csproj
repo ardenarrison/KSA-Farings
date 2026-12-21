@@ -18,6 +18,8 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
     <Version>1.0.0</Version>
+    <Copyright>Copyright 2026 Arden Arrison</Copyright>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
     <ModOutputDir>$(MSBuildThisFileDirectory)..\..\mod\ProceduralFairings\</ModOutputDir>

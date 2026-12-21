@@ -90,3 +90,9 @@ If the game or StarMap is installed somewhere else, pass `-p:KSADir=...` and `-p
 - The mod patches internal game methods, so a KSA update can break a patch. Failures are logged as
   `[ProceduralFairings] patch '...' failed` in `My Games/Kitten Space Agency/logs`. The rest of the mod
   keeps running.
+
+## License
+
+Copyright 2026 Arden Arrison. Licensed under the [Apache License, Version 2.0](LICENSE); see also
+[NOTICE](NOTICE). This covers everything in this repository: source code, scripts, the generated
+meshes and XML, and the release builds.
