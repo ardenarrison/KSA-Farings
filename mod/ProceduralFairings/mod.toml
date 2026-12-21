@@ -3,7 +3,7 @@
 # and the id in "My Games/Kitten Space Agency/manifest.toml".
 id = "ProceduralFairings"
 name = "Procedural Fairings"
-version = "0.1.0"
+version = "1.0.0"
 description = "Kerbal-style procedural fairings: place a fairing base, then shape the fairing section by section in the vehicle editor."
 
 # The game's content loader only registers assets declared in these XML files.
