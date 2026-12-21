@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Procedural fairing bases. The base ring reuses the stock CoreFairingA petal base meshes.
+  The fairing shell itself is not part of this file: the ProceduralFairings plugin draws it
+  from the ring wedges in ProceduralFairingsRings.xml, using the profile you edit in the
+  vehicle editor (select the base, then use the "Procedural Fairing" window).
+
+  Part axis: +X is "up". The top connector is where the payload attaches.
+-->
+<Assets>
+
+  <!-- 1 m diameter base -->
+  <Part Id="ProceduralFairings_Base1W">
+    <SubParts>
+      <SubPart Key="ProceduralFairings_Base1W_Structure" Ref="CoreFairingA_Subpart_PetalBaseStructure1WA" />
+      <SubPart Key="ProceduralFairings_Base1W_Skin" Ref="CoreFairingA_Subpart_PetalBaseSkin1WA" />
+    </SubParts>
+    <EditorTags>
+      <EditorTag Ref="Structural" />
+      <EditorTag Ref="Cargo" />
+    </EditorTags>
+    <Diameters>
+      <Diameter M="1" />
+    </Diameters>
+    <Connectors>
+      <Connector Key="ProceduralFairings_Base1W_Top">
+        <Transform>
+          <Position X="0.0365" />
+        </Transform>
+      </Connector>
+      <Connector Key="ProceduralFairings_Base1W_Bottom">
+        <Transform>
+          <Position X="-0.0365" />
+          <Rotation Z="3.1416" />
+        </Transform>
+      </Connector>
+    </Connectors>
+    <Components>
+      <Collider Key="Collider1">
+        <Colliders>
+          <Cylinder Key="CylinderCollider1">
+            <LocationAsmb X="0" Y="0" Z="0" />
+            <Collider2Asmb X="0" Y="0" Z="1.5708" />
+            <LengthY M="0.073" />
+            <Radius M="0.5" />
+          </Cylinder>
+        </Colliders>
+      </Collider>
+    </Components>
+    <InertMasses>
+      <HollowOpenCylinderMass>
+        <Material Ref="Aluminum.2014" Phase="Solid" />
+        <Length M="0.073" />
+        <OuterRadius M="0.5" />
+        <WallThickness Mm="6" />
+      </HollowOpenCylinderMass>
+    </InertMasses>
+  </Part>
+
+  <!-- 2 m diameter base -->
+  <Part Id="ProceduralFairings_Base2W">
+    <SubParts>
+      <SubPart Key="ProceduralFairings_Base2W_Structure" Ref="CoreFairingA_Subpart_PetalBaseStructure2WA" />
+      <SubPart Key="ProceduralFairings_Base2W_Skin" Ref="CoreFairingA_Subpart_PetalBaseSkin2WA" />
+    </SubParts>
+    <EditorTags>
+      <EditorTag Ref="Structural" />
+      <EditorTag Ref="Cargo" />
+    </EditorTags>
+    <Diameters>
+      <Diameter M="2" />
+    </Diameters>
+    <Connectors>
+      <Connector Key="ProceduralFairings_Base2W_Top">
+        <Transform>
+          <Position X="0.073" />
+        </Transform>
+      </Connector>
+      <Connector Key="ProceduralFairings_Base2W_Bottom">
+        <Transform>
+          <Position X="-0.073" />
+          <Rotation Z="3.1416" />
+        </Transform>
+      </Connector>
+    </Connectors>
+    <Components>
+      <Collider Key="Collider1">
+        <Colliders>
+          <Cylinder Key="CylinderCollider1">
+            <LocationAsmb X="0" Y="0" Z="0" />
+            <Collider2Asmb X="0" Y="0" Z="1.5708" />
+            <LengthY M="0.146" />
+            <Radius M="1" />
+          </Cylinder>
+        </Colliders>
+      </Collider>
+    </Components>
+    <InertMasses>
+      <HollowOpenCylinderMass>
+        <Material Ref="Aluminum.2014" Phase="Solid" />
+        <Length M="0.146" />
+        <OuterRadius M="1" />
+        <WallThickness Mm="8" />
+      </HollowOpenCylinderMass>
+    </InertMasses>
+  </Part>
+
+</Assets>
