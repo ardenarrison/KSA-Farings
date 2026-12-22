@@ -23,6 +23,7 @@ public sealed class FairingModule : Module<FairingModule>, IDisposable, ISequenc
     {
         ["ProceduralFairings_Base1W"] = new("ProceduralFairings_Base1W", 0.0365f, 0.5f),
         ["ProceduralFairings_Base2W"] = new("ProceduralFairings_Base2W", 0.073f, 1.0f),
+        ["ProceduralFairings_Base3W"] = new("ProceduralFairings_Base3W", 0.1095f, 1.5f),
     };
 
     /// <summary>Saved inside each part's &lt;Components&gt; in vehicle and game save files.</summary>
