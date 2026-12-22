@@ -22,7 +22,7 @@ To remove the mod, run `install.ps1 -Uninstall`.
 ## Use
 
 1. In the vehicle editor, open **Structural** or **Cargo** and place **ProceduralFairings_Base1W**
-   (1 m) or **ProceduralFairings_Base2W** (2 m). The scale gizmo works too, because the fairing scales
+   (1 m), **ProceduralFairings_Base2W** (2 m) or **ProceduralFairings_Base3W** (3 m). The scale gizmo works too, because the fairing scales
    with the base.
 2. **Build the shell with the mouse.** A new base has no shell. As soon as you place it on the
    vehicle, build mode starts:

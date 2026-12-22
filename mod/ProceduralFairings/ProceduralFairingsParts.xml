@@ -107,4 +107,60 @@
     </InertMasses>
   </Part>
 
+  <!-- 3 m diameter base. There is no stock 3 m petal base, so it reuses the 2 m meshes scaled 1.5x. -->
+  <Part Id="ProceduralFairings_Base3W">
+    <SubParts>
+      <SubPart Key="ProceduralFairings_Base3W_Structure" Ref="CoreFairingA_Subpart_PetalBaseStructure2WA">
+        <Transform>
+          <Scale X="1.5" Y="1.5" Z="1.5" />
+        </Transform>
+      </SubPart>
+      <SubPart Key="ProceduralFairings_Base3W_Skin" Ref="CoreFairingA_Subpart_PetalBaseSkin2WA">
+        <Transform>
+          <Scale X="1.5" Y="1.5" Z="1.5" />
+        </Transform>
+      </SubPart>
+    </SubParts>
+    <EditorTags>
+      <EditorTag Ref="Structural" />
+      <EditorTag Ref="Cargo" />
+    </EditorTags>
+    <Diameters>
+      <Diameter M="3" />
+    </Diameters>
+    <Connectors>
+      <Connector Key="ProceduralFairings_Base3W_Top">
+        <Transform>
+          <Position X="0.1095" />
+        </Transform>
+      </Connector>
+      <Connector Key="ProceduralFairings_Base3W_Bottom">
+        <Transform>
+          <Position X="-0.1095" />
+          <Rotation Z="3.1416" />
+        </Transform>
+      </Connector>
+    </Connectors>
+    <Components>
+      <Collider Key="Collider1">
+        <Colliders>
+          <Cylinder Key="CylinderCollider1">
+            <LocationAsmb X="0" Y="0" Z="0" />
+            <Collider2Asmb X="0" Y="0" Z="1.5708" />
+            <LengthY M="0.219" />
+            <Radius M="1.5" />
+          </Cylinder>
+        </Colliders>
+      </Collider>
+    </Components>
+    <InertMasses>
+      <HollowOpenCylinderMass>
+        <Material Ref="Aluminum.2014" Phase="Solid" />
+        <Length M="0.219" />
+        <OuterRadius M="1.5" />
+        <WallThickness Mm="10" />
+      </HollowOpenCylinderMass>
+    </InertMasses>
+  </Part>
+
 </Assets>
